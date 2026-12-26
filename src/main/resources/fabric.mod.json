@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "bott-nametag",
+  "version": "1.0.0",
+  "name": "BOTT Nametag Mod",
+  "description": "Shows your own nametag, with your server badge, in third person.",
+  "environment": "client",
+  "mixins": ["bott-nametag.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25"
+  }
+}
